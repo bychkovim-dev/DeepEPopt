@@ -1,0 +1,3 @@
+[submodule "DeepEP"]
+	path = DeepEP
+	url = git@github.com:bychkovim-dev/DeepEP.git
